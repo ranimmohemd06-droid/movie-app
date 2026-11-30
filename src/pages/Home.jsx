@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
-import MovieCard from "../shared/movieCard";
-
+import MovieCard from "../shared/MovieCard";   
 const Home = () => {
   const [movies, setMovies] = useState([]);
   const [loading, setLoading] = useState(true);
